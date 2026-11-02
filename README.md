@@ -1,3 +1,10 @@
+> [!NOTE]
+> **About this fork.** IMASdd_Design is part of [FUSE_Design](https://github.com/TimSlendebroek/FUSE_Design.jl), a public, stable version of the FUSE
+> stack focused on **fusion power-plant design** rather than the time-dependent, digital-twin direction of upstream.
+> The design stack pins upstream **v8.5.2** (no design changes); upstream's own history is on the
+> `upstream-master` branch.
+> To install the whole stack, see [Installing the design stack](https://github.com/TimSlendebroek/FUSE_Design.jl#installing-the-design-stack).
+
 [![CI](https://github.com/ProjectTorreyPines/IMASdd.jl/actions/workflows/runtests.yml/badge.svg)](https://github.com/ProjectTorreyPines/IMASdd.jl/actions/workflows/runtests.yml)
 [![codecov](https://codecov.io/github/ProjectTorreyPines/IMASdd.jl/graph/badge.svg?token=H6OK3LEP60)](https://codecov.io/github/ProjectTorreyPines/IMASdd.jl)
 
